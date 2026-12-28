@@ -1,4 +1,4 @@
-# interviewAI
+# interviewAI - AN Interview Preperation Platform 
 
 **An all-in-one AI-powered career preparation platform** — build your resume, check your ATS score, generate a personalized learning roadmap, and practice interviews with an AI voice interviewer for both technical and HR rounds.
 
